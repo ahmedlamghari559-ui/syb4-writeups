@@ -6,4 +6,4 @@
 3. Extract strings with PowerShell
 
 ## Flag
-RM{...}
+RM{javier_turcot}
